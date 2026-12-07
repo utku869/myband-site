@@ -1,0 +1,16 @@
+/* MyBand statik sayfaları (gizlilik, hesap silme). Mağaza bağlantıları buraya gelir. */
+:root { color-scheme: dark; --bg: #111014; --text: #EDEAE4; --muted: #A9A4AE; --accent: #E5484D; --line: #2A2730; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+header img { width: 44px; height: 44px; }
+h1 { font-size: 28px; margin: 8px 0 4px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); font-size: 14px; }
+a { color: var(--accent); }
+nav.lang { margin: 8px 0 24px; font-size: 14px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+ol li, ul li { margin: 4px 0; }
